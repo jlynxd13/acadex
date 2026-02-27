@@ -1,0 +1,49 @@
+/* ================= HEADER ================= */
+
+.top-header {
+  width: 100%;
+  height: 70px; /* Minimalist */
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  font-family: Arial, sans-serif;
+  color: white;
+  overflow: hidden;
+  z-index: 1;
+  background-color: #086dc0; /* fallback dark blue */
+  border-bottom: 4px solid #fcec14; /* Yellow bottom border */
+}
+
+.header-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: flex-start; /* Title on the left */
+  align-items: center;
+  width: 100%;
+  z-index: 2; /* above wave */
+  position: relative;
+}
+
+/* ================= TITLE ================= */
+
+.header-text h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
+
+.header-text p {
+  margin: 0;
+  font-size: 12px;
+  color: white;
+}

@@ -1,0 +1,184 @@
+.minimal-main {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+  overflow-y: auto;
+}
+
+/* ================= BUTTON ROW ================= */
+
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.minimal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+
+.btn-icon {
+  font-size: 12px;
+}
+
+.primary-btn {
+  background: #ffffff;
+  color: #424242;
+  border: 1px solid #d1d5db;
+}
+
+.primary-btn:hover {
+  background: #f3f4f6;
+}
+
+.outline-btn {
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #374151;
+}
+
+.outline-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ================= SEARCH + FILTER ROW ================= */
+
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* SEARCH INPUT */
+.search-input {
+  height: 32px;
+  width: 267px;
+  padding: 0 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* FILTER SELECT (⬆ moved slightly up) */
+.filter-select {
+  height: 32px;
+  min-width: 150px;
+  padding: 0 8px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+  box-sizing: border-box;
+
+  position: relative;
+  top: 0px;   /* 👈 This aligns it perfectly */
+  right:auto;
+}
+
+.filter-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* ================= TABLE ================= */
+
+.course-table-card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 500px; /* vertical scroll if many courses */
+}
+
+
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* ✅ prevents columns from shifting */
+}
+
+.course-table th,
+.course-table td {
+  padding: 10px 12px;
+  font-size: 13px;
+  border-bottom: 1px solid #e5e7eb;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle; /* center text */
+}
+
+.course-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  text-align: left;
+}
+.action-cell {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-start;
+  align-items: center;
+}
+/* ================= ACTION BUTTONS ================= */
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  padding: 4px 8px;
+  margin-right: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  background: #ffffff;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.edit-btn:hover {
+  background: #e0f2ff;
+}
+
+.archive-btn {
+  background: #ffffff;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+}
+
+.archive-btn:hover {
+  background: #fee2e2;
+}
+
+.empty-text {
+  font-size: 13px;
+  color: #6b7280;
+}

@@ -1,0 +1,11 @@
+/* textcontent.css */
+
+/* Generic container for text instructions */
+.text-content {
+  font-family: 'Inter', 'Roboto', sans-serif;  /* added font */
+  font-size: 14px;            /* readable size */
+  line-height: 1.6;           /* comfortable spacing between lines */
+  color: #333333;             /* neutral dark text */
+  margin-top: 12px;           /* spacing from elements above */
+  padding: 8px 0;             /* vertical padding for breathing room */
+}

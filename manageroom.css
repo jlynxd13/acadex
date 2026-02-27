@@ -1,0 +1,135 @@
+/* ================= MAIN CONTAINER ================= */
+
+.room-main {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+  overflow-y: auto;
+}
+
+/* ================= BUTTON ROW ================= */
+
+.room-button-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+/* ================= SEARCH + SORT ROW ================= */
+
+.room-filter-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+/* ================= BUTTON BASE ================= */
+
+.room-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  border: 1px solid #d1d5db;
+  background: white;
+  color: #424242;
+}
+
+/* Outline Button */
+.room-outline:hover {
+  background: #f3f4f6;
+}
+
+/* Primary Button */
+.room-primary:hover {
+  background: #f3f4f6;
+}
+
+/* ================= SEARCH INPUT ================= */
+
+.room-search-input {
+  height: 30px;
+  width: 220px;
+  padding: 0 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.room-search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* ================= SORT SELECT ================= */
+
+.room-sort-select {
+  height: 32px;
+  min-width: 170px;
+  padding: 0 8px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.room-sort-select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* ================= TABLE CARD ================= */
+
+.room-table-card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 500px;
+}
+
+/* ================= TABLE ================= */
+
+.room-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.room-table th,
+.room-table td {
+  padding: 10px 12px;
+  font-size: 13px;
+  border-bottom: 1px solid #e5e7eb;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.room-table th {
+  background: #f9fafb;
+  font-weight: 600;
+  text-align: left;
+}
+
+/* ================= EMPTY TEXT ================= */
+
+.room-empty-text {
+  font-size: 13px;
+  color: #6b7280;
+}

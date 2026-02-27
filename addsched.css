@@ -1,0 +1,35 @@
+.addsched-layout {
+  display: flex;
+  height: 100vh;
+  font-family: Inter, sans-serif;
+}
+
+.addsched-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  
+
+}
+
+/* ================= MAIN CONTENT ================= */
+.addsched-content {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+}
+.btn-proceed {
+  background-color: #3b82f6; /* Sky blue */
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-proceed:hover {
+  background-color: #2563eb;
+}

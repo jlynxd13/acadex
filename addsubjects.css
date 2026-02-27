@@ -1,0 +1,123 @@
+/* MAIN CONTENT AREA (Dashboard style) */
+.addsubjects-content {
+  padding: 20px;
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+}
+
+/* BUTTON ROW */
+.button-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+/* MINIMAL BUTTON */
+.minimal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.minimal-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn {
+  background: #ffffff;
+  color: rgb(66, 66, 66);
+  border: 1px solid #d1d5db;
+}
+
+.primary-btn:hover {
+  background: #f3f4f6;
+}
+
+/* OUTLINE BUTTON */
+.outline-btn {
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #374151;
+}
+
+.outline-btn:hover {
+  background: #f3f4f6;
+}
+
+/* FORM CARD */
+.subject-card {
+  max-width: 480px;        /* slightly wider */
+  width: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-left: 0;           /* left align */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.subject-card h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  text-align: left;        /* align text left for minimal look */
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-row label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.form-row input,
+.form-row select {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #ffffff;
+  color: #424242;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 1px #6366f1;
+}
+
+/* SAVE BUTTON FULL WIDTH */
+.save-btn {
+  margin-top: 10px;
+  width: 100%;
+  background: rgb(0, 0, 255);
+  color: white;
+  justify-content: center;
+}
+.save-btn:hover {
+  background: rgb(0, 0, 184);
+}

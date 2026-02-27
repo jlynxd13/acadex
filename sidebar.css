@@ -1,0 +1,148 @@
+/* Sidebar Container */
+.sidebar {
+  width: 190px;
+  height: 100vh;
+  background: #0263b3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 16px;
+  font-family: "Inter", sans-serif;
+  border-right: 4px #fcec14 solid;
+  overflow: auto;
+}
+
+/* Logo Section */
+.sidebar-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Logo */
+.sidebar-logo img {
+  width: 110px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* System Title */
+.sidebar-title {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* ================= AVATAR CENTERED DIVIDER ================= */
+.avatar-divider {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 20px 0;
+  position: relative;
+}
+
+.avatar-divider::before,
+.avatar-divider::after {
+  content: "";
+  flex: 1;
+  height: 3px;
+  background-color: #fcec14;
+}
+
+.sidebar-avatar {
+  width: 50px;
+  height: 50px;
+  background-color: #fcec14;
+  color: #023492;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin: 0 8px; /* space between lines */
+  transition: transform 0.2s ease;
+}
+
+.sidebar-avatar:hover {
+  transform: scale(1.05);
+}
+
+.avatar-role {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Avatar Dropdown */
+.avatar-dropdown {
+  position: absolute;
+  top: 60px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 10px;
+  width: 130px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 10;
+}
+
+.avatar-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #023492;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.avatar-item:hover {
+  background: #f3f4f6;
+}
+
+/* Navigation */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Nav Item Base */
+.nav-item {
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.nav-item:hover {
+  background: #fff567d8;
+  color: #424242;
+}
+
+/* Active */
+.nav-item.active {
+  background: #fcec14;
+  color: #424242;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
+}

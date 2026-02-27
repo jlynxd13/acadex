@@ -1,0 +1,82 @@
+/* ================= LAYOUT ================= */
+
+.sp-layout {
+  display: flex;
+  height: 100vh;
+  font-family: Inter, sans-serif;
+}
+
+.sp-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sp-content {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+}
+
+/* ================= CARDS ROW ================= */
+
+.sp-cards-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: nowrap;
+  padding-bottom: 10px;
+}
+
+/* ================= CARD ================= */
+
+.sp-card {
+  flex: 1;
+  min-width: 160px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.sp-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.sp-card:active {
+  transform: scale(0.98);
+}
+
+/* ================= ICON ================= */
+
+.sp-card-icon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #81a9ff;
+  color: #ffffff;
+  border-radius: 50%;
+}
+
+/* ================= TEXT ================= */
+
+.sp-card-label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.sp-card-description {
+  font-size: 12px;
+  color: #6b7280;
+}

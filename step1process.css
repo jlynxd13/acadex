@@ -1,0 +1,81 @@
+/* ================= STEP 1 CONTENT ================= */
+
+.step1-content {
+flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f3f4f6);
+}
+
+/* ================= CARD ================= */
+
+.step1-card {
+  margin-top: 20px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 750px;
+}
+
+.step1-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* ================= FORM STRUCTURE ================= */
+
+.step1-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.step1-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.step1-group label {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.step1-group input,
+.step1-group select {
+  padding: 8px 10px;
+  font-size: 13px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  outline: none;
+  background: #ffffff;
+}
+
+.step1-group input:focus,
+.step1-group select:focus {
+  border-color: #999;
+}
+
+/* ================= ACTIONS ================= */
+
+.step1-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.step1-next-btn {
+  padding: 8px 18px;
+  font-size: 13px;
+  border: none;
+  background: #111827;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.step1-next-btn:hover {
+  opacity: 0.9;
+}

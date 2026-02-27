@@ -1,0 +1,86 @@
+/* uploadsubjects.css updates */
+
+/* BUTTON ROW */
+.uploadsubjects-button-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: -14px;
+  align-items: center; /* ensures vertical alignment */
+}
+
+/* BACK BUTTON */
+.uploadsubjects-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px; /* same height for both buttons */
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #424242;
+}
+
+.uploadsubjects-back-btn:hover {
+  background: #f3f4f6;
+}
+
+/* CHOOSE FILE BUTTON */
+.uploadsubjects-choose-file-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px; /* same height as back button */
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #424242;
+  margin-top: 0; /* remove previous negative margin */
+}
+
+.uploadsubjects-choose-file-btn:hover {
+  background: #f3f4f6;
+}
+/* PREVIEW CARD */
+.preview-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  margin-top: -10px;
+}
+
+/* PREVIEW TABLE */
+.preview-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.preview-table th,
+.preview-table td {
+  border: 1px solid #e5e7eb;
+  padding: 8px 12px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.preview-table th {
+  background-color: #f9fafb;
+  font-weight: 600;
+}
+
+/* SAVE BUTTON FULL WIDTH */
+.save-btn {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+}
+

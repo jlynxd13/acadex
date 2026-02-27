@@ -1,0 +1,166 @@
+.main-content {
+  flex: 1;
+  background: #f3f4f6;
+  padding: 20px;
+  font-family: Inter, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-filter-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  height: 18px;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+.filter-dropdown {
+  height: 32px;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.table-container {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 500px;
+}
+
+.proctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  table-layout: fixed;
+}
+
+.proctor-table th,
+.proctor-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.proctor-table th {
+  background-color: #f9fafb;
+  font-weight: 600;
+  text-align: center;
+}
+
+.proctor-table tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+.no-results {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+/* COLUMN WIDTHS & ALIGNMENT */
+.proctor-table th:first-child,
+.proctor-table td:first-child {
+  width: 50px; /* Checkbox */
+  text-align: center;
+}
+
+.proctor-table th:nth-child(2),
+.proctor-table td:nth-child(2) {
+  width: 250px; /* Faculty Name */
+  text-align: left;
+  padding-left: 12px;
+}
+
+.proctor-table th:nth-child(3),
+.proctor-table td:nth-child(3) {
+  width: 250px; /* Email */
+  text-align: left;
+  padding-left: 12px;
+}
+
+.proctor-table th:nth-child(4),
+.proctor-table td:nth-child(4) {
+  width: 150px; /* Faculty Type */
+  text-align: left; /* Align text in center */
+  padding-left: 0;
+}
+
+.proctor-table th:last-child,
+.proctor-table td:last-child {
+  width: 180px; /* Actions wider to fit buttons */
+  text-align: center;
+  padding-left: 0;
+}
+
+/* ACTION BUTTONS */
+.action-cell {
+  display: flex;
+  gap: 8px;
+  justify-content: center; /* Center buttons horizontally */
+  align-items: center;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center icon + label */
+  gap: 4px;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.edit-btn {
+  background: #fff;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.edit-btn:hover {
+  background: #e0f2ff;
+}
+
+.archive-btn {
+  background: #fff;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+}
+
+.archive-btn:hover {
+  background: #fee2e2;
+}
+
+/* CHECKBOX SCALE */
+.proctor-table input[type="checkbox"] {
+  transform: scale(1.1);
+  vertical-align: middle;
+  cursor: pointer;
+}
